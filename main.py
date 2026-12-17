@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Ruling from the family court of group chats: everyone is right, "
-    "dinner is at seven, and whoever replies next is hosting."
+    "Official verdict: everyone in this chat is right, dinner is at seven "
+    "at whoever replies next's house. Case closed."
 )
 
 
